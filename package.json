@@ -1,0 +1,26 @@
+{
+  "name": "pdf-revision-diff-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to compare two PDF files locally: diffs SHA-256 digests, page counts, %%EOF revisions, MediaBox sizes, and embedded font/image counts before running visual redline comparison.",
+  "main": "index.js",
+  "bin": {
+    "pdf-revision-diff-audit": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test index.test.js"
+  },
+  "keywords": [
+    "compare-pdf",
+    "pdf-diff",
+    "redline",
+    "sha256",
+    "pdf-audit",
+    "cli"
+  ],
+  "author": "PDFFields",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/compare-pdf",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
